@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Data (download it again instead of committing it)
+data/raw/
+data/processed/
