@@ -1,0 +1,62 @@
+stock_code,code_group,in_product_sales,reason
+POST,shipping,no,"Delivery charge, not merchandise"
+DOT,shipping,no,"Delivery charge, not merchandise"
+C2,shipping,no,"Delivery charge, not merchandise"
+M,manual,no,Manual entry; contents unknown
+D,discount,no,"Discount line, not a product"
+S,sample,no,"Samples, not a sale"
+BANK CHARGES,fee,no,"Bank, marketplace or commission charge"
+AMAZONFEE,fee,no,"Bank, marketplace or commission charge"
+CRUK,fee,no,"Bank, marketplace or commission charge"
+ADJUST,adjustment,no,Accounting or stock adjustment
+ADJUST2,adjustment,no,Accounting or stock adjustment
+B,adjustment,no,Accounting or stock adjustment
+TEST001,test,no,Test record
+TEST002,test,no,Test record
+GIFT_0001_10,voucher,no,"Gift voucher; money paid in advance, not a product"
+GIFT_0001_20,voucher,no,"Gift voucher; money paid in advance, not a product"
+GIFT_0001_30,voucher,no,"Gift voucher; money paid in advance, not a product"
+GIFT_0001_40,voucher,no,"Gift voucher; money paid in advance, not a product"
+GIFT_0001_50,voucher,no,"Gift voucher; money paid in advance, not a product"
+GIFT_0001_60,voucher,no,"Gift voucher; money paid in advance, not a product"
+GIFT_0001_70,voucher,no,"Gift voucher; money paid in advance, not a product"
+GIFT_0001_80,voucher,no,"Gift voucher; money paid in advance, not a product"
+GIFT_0001_90,voucher,no,"Gift voucher; money paid in advance, not a product"
+GIFT,voucher,no,"Gift voucher; money paid in advance, not a product"
+PADS,unclear,no,Placeholder or unexplained code with negligible value
+C3,unclear,no,Placeholder or unexplained code with negligible value
+SP1002,product,yes,Real merchandise with a non-standard code
+DCGS0003,product,yes,Real merchandise with a non-standard code
+DCGS0004,product,yes,Real merchandise with a non-standard code
+DCGS0006,product,yes,Real merchandise with a non-standard code
+DCGS0016,product,yes,Real merchandise with a non-standard code
+DCGS0027,product,yes,Real merchandise with a non-standard code
+DCGS0036,product,yes,Real merchandise with a non-standard code
+DCGS0037,product,yes,Real merchandise with a non-standard code
+DCGS0039,product,yes,Real merchandise with a non-standard code
+DCGS0041,product,yes,Real merchandise with a non-standard code
+DCGS0044,product,yes,Real merchandise with a non-standard code
+DCGS0053,product,yes,Real merchandise with a non-standard code
+DCGS0055,product,yes,Real merchandise with a non-standard code
+DCGS0056,product,yes,Real merchandise with a non-standard code
+DCGS0057,product,yes,Real merchandise with a non-standard code
+DCGS0058,product,yes,Real merchandise with a non-standard code
+DCGS0059,product,yes,Real merchandise with a non-standard code
+DCGS0060,product,yes,Real merchandise with a non-standard code
+DCGS0062,product,yes,Real merchandise with a non-standard code
+DCGS0066N,product,yes,Real merchandise with a non-standard code
+DCGS0066P,product,yes,Real merchandise with a non-standard code
+DCGS0067,product,yes,Real merchandise with a non-standard code
+DCGS0068,product,yes,Real merchandise with a non-standard code
+DCGS0069,product,yes,Real merchandise with a non-standard code
+DCGS0070,product,yes,Real merchandise with a non-standard code
+DCGS0071,product,yes,Real merchandise with a non-standard code
+DCGS0072,product,yes,Real merchandise with a non-standard code
+DCGS0073,product,yes,Real merchandise with a non-standard code
+DCGS0074,product,yes,Real merchandise with a non-standard code
+DCGS0075,product,yes,Real merchandise with a non-standard code
+DCGS0076,product,yes,Real merchandise with a non-standard code
+DCGSSBOY,product,yes,Real merchandise with a non-standard code
+DCGSSGIRL,product,yes,Real merchandise with a non-standard code
+DCGSLBOY,product,yes,Real merchandise with a non-standard code
+DCGSLGIRL,product,yes,Real merchandise with a non-standard code
