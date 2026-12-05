@@ -2,6 +2,9 @@
 -- repeats left out). One fact table, four dimensions.
 -- model.category_rules is filled by src/build_model.py before this file runs.
 
+-- The analysis views read these tables; 04_analysis.sql recreates them.
+DROP SCHEMA IF EXISTS analysis CASCADE;
+
 DROP TABLE IF EXISTS model.fact_sales, model.dim_date, model.dim_product,
                      model.dim_customer, model.dim_country;
 

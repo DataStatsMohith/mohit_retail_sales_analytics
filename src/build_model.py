@@ -5,6 +5,7 @@ from clean import markdown_table
 from db import PROJECT_ROOT, connect
 
 MODEL_SQL = PROJECT_ROOT / "sql" / "03_model.sql"
+ANALYSIS_SQL = PROJECT_ROOT / "sql" / "04_analysis.sql"
 RULES_CSV = PROJECT_ROOT / "data" / "reference" / "category_rules.csv"
 SPOT_CHECK_CSV = PROJECT_ROOT / "docs" / "category_spot_check.csv"
 REPORT = PROJECT_ROOT / "docs" / "category_report.md"
@@ -73,6 +74,8 @@ def build():
         conn.execute("TRUNCATE model.category_rules")
         conn.cursor().executemany("INSERT INTO model.category_rules VALUES (%s, %s, %s)", rules)
         conn.execute(MODEL_SQL.read_text(encoding="utf-8"))
+        # Rebuilding the model drops the analysis views, so recreate them.
+        conn.execute(ANALYSIS_SQL.read_text(encoding="utf-8"))
 
 
 def verdict_counts(verdicts):
