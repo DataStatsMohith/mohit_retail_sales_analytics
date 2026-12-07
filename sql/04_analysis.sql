@@ -153,7 +153,8 @@ scored AS (
            ceil(5 * cume_dist() OVER (ORDER BY monetary))::int AS m_score
     FROM base
 )
-SELECT *,
+-- customer_key lets Power BI link this view to dim_customer without blanks.
+SELECT c.customer_key, s.*,
        CASE
            WHEN r_score >= 4 AND f_score >= 4 THEN 'Champions'
            WHEN r_score = 3  AND f_score >= 4 THEN 'Loyal'
@@ -163,7 +164,8 @@ SELECT *,
            WHEN r_score = 3                   THEN 'Needs attention'
            ELSE 'Lapsed'
        END AS segment
-FROM scored;
+FROM scored AS s
+JOIN model.dim_customer AS c USING (customer_id);
 
 CREATE VIEW analysis.segments AS
 SELECT segment,

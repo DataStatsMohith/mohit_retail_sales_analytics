@@ -119,3 +119,14 @@ def test_cohort_retention(lines):
     # Month 0 of every cohort is the whole cohort.
     assert frame("""SELECT count(*) AS n FROM analysis.cohort_retention
                     WHERE months_after = 0 AND active_customers <> cohort_size""")["n"][0] == 0
+
+
+def test_rfm_links_to_the_customer_dimension():
+    # Power BI needs a key with no blanks and no duplicates to link the two.
+    rfm = frame("SELECT customer_key, customer_id FROM analysis.rfm")
+    assert rfm["customer_key"].notna().all()
+    assert rfm["customer_key"].is_unique
+    dim = frame("SELECT customer_key, customer_id FROM model.dim_customer")
+    joined = rfm.merge(dim, on="customer_key", suffixes=("_rfm", "_dim"))
+    assert len(joined) == len(rfm)
+    assert (joined["customer_id_rfm"] == joined["customer_id_dim"]).all()
